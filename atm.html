@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atmosfera: Structură și Compoziție (Clasa a V-a)</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f0f8ff; /* Albastru foarte deschis */
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 6px 20px rgba(0, 50, 100, 0.1);
+        }
+        h1, h2, h3 {
+            color: #0077c2; /* Albastru intens */
+            border-bottom: 2px solid #b3e5fc;
+            padding-bottom: 10px;
+            margin-top: 25px;
+        }
+        .section {
+            margin-bottom: 40px;
+            padding: 20px;
+            border: 1px solid #e1f5fe;
+            border-radius: 10px;
+            background-color: #ffffff;
+        }
+        .glossary table, .composition table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        .glossary th, .glossary td, .composition th, .composition td {
+            border: 1px solid #b3e5fc;
+            padding: 10px;
+            text-align: left;
+        }
+        .glossary th, .composition th {
+            background-color: #4fc3f7; /* Albastru mediu */
+            color: white;
+        }
+        .question {
+            margin-bottom: 15px;
+            padding: 15px;
+            background-color: #e0f7fa; /* Turcoaz deschis */
+            border-radius: 8px;
+            border-left: 5px solid #00bcd4;
+        }
+        .feedback {
+            margin-top: 10px;
+            font-weight: bold;
+            padding: 5px;
+            border-radius: 3px;
+        }
+        button {
+            background-color: #26a69a; /* Turcoaz */
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+            transition: background-color 0.3s;
+        }
+        button:hover {
+            background-color: #00897b;
+        }
+        input[type="radio"], input[type="text"] {
+            margin-right: 8px;
+        }
+        .fill-in-the-blank input[type="text"], .matching-q select {
+            padding: 5px;
+            border: 1px solid #00bcd4;
+            border-radius: 3px;
+        }
+        .matching-pair {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+            border-bottom: 1px dashed #b3e5fc;
+        }
+        .matching-pair:last-child {
+            border-bottom: none;
+        }
+        .matching-q {
+            font-weight: bold;
+            flex-basis: 50%;
+        }
+        .matching-options {
+            flex-basis: 40%;
+            text-align: right;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Structura și Compoziția Atmosferei</h1>
+    <p>Bun venit! Parcurge materialul teoretic și apoi testează-ți cunoștințele.</p>
+
+    <div class="section" id="sectiune-teorie">
+        <h2>1. 📘 Secțiune cu Informație și Teorie</h2>
+
+        <h3>I. Glosar de Termeni Importanți</h3>
+        <div class="glossary">
+            <table>
+                <tr><th>Termen</th><th>Explicație Simplă</th></tr>
+                <tr><td>**Atmosferă**</td><td>Învelișul de aer (gaze) care înconjoară Pământul.</td></tr>
+                <tr><td>**Azot (Nitrogen)**</td><td>Cel mai abundent gaz din atmosferă ($\approx 78\%$).</td></tr>
+                <tr><td>**Oxigen**</td><td>Gazul vital, necesar pentru respirație și ardere ($\approx 21\%$).</td></tr>
+                <tr><td>**Troposferă**</td><td>Cel mai de jos strat, unde se formează norii și vremea.</td></tr>
+                <tr><td>**Stratul de Ozon**</td><td>Un strat care ne protejează de razele dăunătoare ale Soarelui.</td></tr>
+            </table>
+        </div>
+
+        <h3>II. Structura Atmosferei (Straturile)</h3>
+        <p>Atmosfera este împărțită pe verticală în straturi, fiecare cu rolul său:</p>
+        
+
+[Image of the layers of the atmosphere]
+
+        <ul>
+            <li>**Troposfera:** Stratul în care trăim. Aici se produc **toate fenomenele meteo** (ploaie, vânt, zăpadă).</li>
+            <li>**Stratul de Ozon (în Stratosferă):** Acționează ca o **cremă de protecție solară**, absorbind razele UV.</li>
+            <li>**Termosfera:** Aici ard **meteoriții** (stelele căzătoare), protejând Pământul.</li>
+        </ul>
+    </div>
+
+    <div class="section" id="sectiune-adevarat-fals">
+        <h2>2. ✅ Adevărat / Fals</h2>
+        <p>Alege dacă afirmația este Adevărată sau Falsă. Apasă "Verifică" pentru a vedea rezultatul.</p>
+
+        <form id="quiz-af">
+            <div class="question">
+                <p>1. **Oxigenul** este cel mai întâlnit gaz în compoziția atmosferei.</p>
+                <input type="radio" name="q1" value="fals"> Fals
+                <input type="radio" name="q1" value="adevarat"> Adevărat
+                <div class="feedback" id="fb1"></div>
+            </div>
+
+            <div class="question">
+                <p>2. **Troposfera** este stratul unde se formează norii și fenomenele meteo.</p>
+                <input type="radio" name="q2" value="fals"> Fals
+                <input type="radio" name="q2" value="adevarat"> Adevărat
+                <div class="feedback" id="fb2"></div>
+            </div>
+
+            <div class="question">
+                <p>3. **Dioxidul de Carbon** este esențial doar pentru respirația oamenilor.</p>
+                <input type="radio" name="q3" value="fals"> Fals
+                <input type="radio" name="q3" value="adevarat"> Adevărat
+                <div class="feedback" id="fb3"></div>
+            </div>
+
+            <button type="button" onclick="checkAF()">Verifică Răspunsurile A/F</button>
+        </form>
+    </div>
+
+    <div class="section" id="sectiune-test-multiplu">
+        <h2>3. 🧠 Test de Verificare a Cunoștințelor</h2>
+        <p>Alege varianta corectă. O singură variantă este corectă pentru fiecare întrebare.</p>
+
+        <form id="quiz-mc">
+            <div class="question">
+                <p>1. Care gaz din atmosferă are rolul de a proteja Pământul de razele ultraviolete (UV)?</p>
+                <input type="radio" name="mcq1" value="a"> A) Azotul
+                <input type="radio" name="mcq1" value="b"> B) Stratul de Ozon
+                <input type="radio" name="mcq1" value="c"> C) Vaporii de Apă
+            </div>
+
+            <div class="question">
+                <p>2. În ce strat al atmosferei ard meteoriții?</p>
+                <input type="radio" name="mcq2" value="a"> A) Troposferă
+                <input type="radio" name="mcq2" value="b"> B) Termosferă
+                <input type="radio" name="mcq2" value="c"> C) Stratosferă
+            </div>
+
+            <div class="question">
+                <p>3. Care este procentul aproximativ al **Azotului** în compoziția atmosferei?</p>
+                <input type="radio" name="mcq3" value="a"> A) Circa $21\%$
+                <input type="radio" name="mcq3" value="b"> B) Circa $50\%$
+                <input type="radio" name="mcq3" value="c"> C) Circa $78\%$
+            </div>
+
+            <button type="button" onclick="checkMCQ()">Verifică Testul</button>
+            <div class="feedback" id="mcq-score"></div>
+        </form>
+    </div>
+
+    <div class="section" id="sectiune-completare">
+        <h2>4.✍️ Completează Spațiul Liber</h2>
+        <p>Completează spațiile libere cu termenii potriviți: **Oxigen**, **Troposferă**, **Fotosinteză**, **Atmosferă**.</p>
+
+        <form id="fill-in-form">
+            <div class="question fill-in-the-blank">
+                <p>1. <input type="text" id="blank1"> este învelișul de gaze care înconjoară planeta Pământ.</p>
+            </div>
+            <div class="question fill-in-the-blank">
+                <p>2. Gazul vital, necesar pentru respirație, este <input type="text" id="blank2">.</p>
+            </div>
+            <div class="question fill-in-the-blank">
+                <p>3. Procesul prin care plantele folosesc Dioxidul de Carbon se numește <input type="text" id="blank3">.</p>
+            </div>
+            <div class="question fill-in-the-blank">
+                <p>4. Toate fenomenele meteorologice se produc în stratul numit <input type="text" id="blank4">.</p>
+            </div>
+
+            <button type="button" onclick="checkFillIn()">Verifică Completarea</button>
+            <div class="feedback" id="fill-in-score"></div>
+        </form>
+    </div>
+    
+    <div class="section" id="sectiune-potrivire">
+        <h2>5. 🧩 Potrivește Perechea</h2>
+        <p>Potrivește stratul de atmosferă din stânga cu rolul său principal din dreapta.</p>
+        
+        <form id="matching-form">
+            <div class="matching-pair">
+                <span class="matching-q">1. Troposfera</span>
+                <span class="matching-options">
+                    <select id="match1">
+                        <option value="">Alege rolul...</option>
+                        <option value="a">Protecția împotriva razelor UV</option>
+                        <option value="b">Arderea meteoriților</option>
+                        <option value="c">Locul unde se formează ploaia și vântul</option>
+                    </select>
+                </span>
+            </div>
+            
+            <div class="matching-pair">
+                <span class="matching-q">2. Stratul de Ozon</span>
+                <span class="matching-options">
+                    <select id="match2">
+                        <option value="">Alege rolul...</option>
+                        <option value="a">Protecția împotriva razelor UV</option>
+                        <option value="b">Arderea meteoriților</option>
+                        <option value="c">Locul unde se formează ploaia și vântul</option>
+                    </select>
+                </span>
+            </div>
+            
+            <div class="matching-pair">
+                <span class="matching-q">3. Termosfera</span>
+                <span class="matching-options">
+                    <select id="match3">
+                        <option value="">Alege rolul...</option>
+                        <option value="a">Protecția împotriva razelor UV</option>
+                        <option value="b">Arderea meteoriților</option>
+                        <option value="c">Locul unde se formează ploaia și vântul</option>
+                    </select>
+                </span>
+            </div>
+            
+            <button type="button" onclick="checkMatching()">Verifică Potrivirea</button>
+            <div class="feedback" id="matching-score"></div>
+        </form>
+    </div>
+
+</div>
+
+<script>
+    // Ajută la curățarea textului (fără diacritice, fără spații suplimentare)
+    function cleanText(text) {
+        return text.trim().toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+    }
+
+    // SECȚIUNEA 2: ADEVĂRAT / FALS
+    function checkAF() {
+        const answers = {
+            'q1': 'fals',
+            'q2': 'adevarat',
+            'q3': 'fals'
+        };
+        let score = 0;
+
+        for (let i = 1; i <= 3; i++) {
+            const name = 'q' + i;
+            const feedbackElement = document.getElementById('fb' + i);
+            const selected = document.querySelector(`input[name="${name}"]:checked`);
+
+            if (selected) {
+                if (selected.value === answers[name]) {
+                    feedbackElement.innerHTML = 'Corect! ✅';
+                    feedbackElement.style.backgroundColor = '#d4edda';
+                    feedbackElement.style.color = '#155724';
+                    score++;
+                } else {
+                    feedbackElement.innerHTML = `Greșit. Răspunsul corect era: ${answers[name].charAt(0).toUpperCase() + answers[name].slice(1)}. ❌`;
+                    feedbackElement.style.backgroundColor = '#f8d7da';
+                    feedbackElement.style.color = '#721c24';
+                }
+            } else {
+                feedbackElement.innerHTML = 'Selectează un răspuns.';
+                feedbackElement.style.backgroundColor = '#fff3cd';
+                feedbackElement.style.color = '#856404';
+            }
+        }
+        alert(`Ai obținut ${score} din 3 la Adevărat/Fals!`);
+    }
+
+    // SECȚIUNEA 3: ALEGERE MULTIPLĂ
+    function checkMCQ() {
+        const mcqAnswers = {
+            'mcq1': 'b', // Stratul de Ozon
+            'mcq2': 'b', // Termosferă
+            'mcq3': 'c'  // Circa 78% (Azot)
+        };
+        let score = 0;
+        let totalQuestions = 3;
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const name = 'mcq' + i;
+            const selected = document.querySelector(`input[name="${name}"]:checked`);
+
+            const choices = document.querySelectorAll(`input[name="${name}"]`);
+            choices.forEach(choice => {
+                const label = choice.parentNode;
+                label.style.backgroundColor = '#e0f7fa'; // Reset
+            });
+
+            if (selected) {
+                if (selected.value === mcqAnswers[name]) {
+                    score++;
+                    selected.parentNode.style.backgroundColor = '#ccffcc';
+                } else {
+                    selected.parentNode.style.backgroundColor = '#ffcccc';
+                }
+            }
+        }
+
+        const scoreElement = document.getElementById('mcq-score');
+        scoreElement.innerHTML = `Ai răspuns corect la **${score} din ${totalQuestions}** întrebări!`;
+        scoreElement.style.color = score === totalQuestions ? 'green' : (score > 0 ? 'orange' : 'red');
+    }
+
+    // SECȚIUNEA 4: COMPLETAȚI SPAȚIUL LIBER
+    function checkFillIn() {
+        const fillInAnswers = {
+            'blank1': 'Atmosfera', 
+            'blank2': 'Oxigen',
+            'blank3': 'Fotosinteza',
+            'blank4': 'Troposfera'
+        };
+        let score = 0;
+        let totalQuestions = 4;
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const id = 'blank' + i;
+            const input = document.getElementById(id);
+            const inputValue = cleanText(input.value);
+
+            const expectedValue = cleanText(fillInAnswers[id]);
+
+            if (inputValue === expectedValue) {
+                score++;
+                input.style.backgroundColor = '#ccffcc';
+                input.title = "Corect!";
+            } else {
+                input.style.backgroundColor = '#ffcccc';
+                input.title = `Greșit! Răspunsul era: ${fillInAnswers[id]}`;
+            }
+        }
+
+        const scoreElement = document.getElementById('fill-in-score');
+        scoreElement.innerHTML = `Ai completat corect **${score} din ${totalQuestions}** spații libere!`;
+        scoreElement.style.color = score === totalQuestions ? 'green' : (score > 0 ? 'orange' : 'red');
+    }
+    
+    // SECȚIUNEA 5: POTRIVEȘTE PERECHEA
+    function checkMatching() {
+        // Răspunsuri corecte:
+        // 1. Troposfera -> c) Locul unde se formează ploaia și vântul
+        // 2. Stratul de Ozon -> a) Protecția împotriva razelor UV
+        // 3. Termosfera -> b) Arderea meteoriților
+        const matchingAnswers = {
+            'match1': 'c', 
+            'match2': 'a', 
+            'match3': 'b'
+        };
+        let score = 0;
+        let totalQuestions = 3;
+
+        for (let i = 1; i <= totalQuestions; i++) {
+            const id = 'match' + i;
+            const selectElement = document.getElementById(id);
+            const parentElement = selectElement.closest('.matching-pair');
+
+            if (selectElement.value === matchingAnswers[id]) {
+                score++;
+                parentElement.style.backgroundColor = '#ccffcc'; // Verde deschis
+            } else if (selectElement.value === "") {
+                parentElement.style.backgroundColor = 'white'; // Fără selecție
+            } else {
+                parentElement.style.backgroundColor = '#ffcccc'; // Roșu deschis
+            }
+        }
+
+        const scoreElement = document.getElementById('matching-score');
+        scoreElement.innerHTML = `Ai potrivit corect **${score} din ${totalQuestions}** perechi!`;
+        scoreElement.style.color = score === totalQuestions ? 'green' : (score > 0 ? 'orange' : 'red');
+    }
+</script>
+
+</body>
+</html>
